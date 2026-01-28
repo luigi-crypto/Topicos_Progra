@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OPENCV-nuevo/OPENCV-nuevo.vcxproj" Id="6f7ffdd2-28ae-4987-ada6-451384f2b8b0" />
+</Solution>
